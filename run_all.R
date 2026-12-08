@@ -1,0 +1,7 @@
+options(stringsAsFactors = FALSE)
+root <- normalizePath(".", mustWork = TRUE)
+if (!file.exists(file.path(root, "R", "01_download_data.R"))) stop("Run from the project root.")
+for (d in c("data/raw", "data/processed", "figures", "tables", "diagnostics", "submission")) dir.create(d, recursive=TRUE, showWarnings=FALSE)
+for (f in sprintf("R/%02d_%s.R", 1:6, c("download_data","clean_data","descriptive_analysis","regression_analysis","sensitivity_analysis","generate_outputs"))) source(f, local=FALSE)
+source("R/07_verify_results.R",local=FALSE)
+writeLines(capture.output(sessionInfo()), "session_info.txt")

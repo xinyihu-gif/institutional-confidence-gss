@@ -1,0 +1,9 @@
+Core cross-sectional cases only; 2018, 2022, 2024.
+WTSSNRPS is used; weights normalized to equal total weight in each year for pooled models.
+VSTRAT values are disjoint across the three years; VPSU is nested within VSTRAT.
+survey.lonely.psu='adjust'; survey.adjust.domain.lonely=TRUE.
+Outcome-specific domains preserve the full survey design.
+AGE=18-89 (89 is top-coded), EDUC=0-20 (20 is top-coded).
+SEX is coded male/female as supplied; in recent web surveys it combines birth/self report rather than interviewer observation.
+WRKSTAT codes 1-3 employed, 4 unemployed, 5 retired, 6 in school, 7 keeping house, 8 other.
+2024 CONLABOR is the original 'organized labor' wording on FORM=1; CONLABORY is alternate 'labor unions' on FORM=2.

@@ -1,0 +1,7 @@
+"institution","year","total_core","valid_outcome","not_asked_or_inapplicable","dont_know","no_answer","skipped_web","other_missing","valid_class_among_outcome","descriptive_n","regression_n","excluded_outcome","excluded_class_after_outcome","excluded_weight_after_class","excluded_covariates_after_descriptive"
+"bus","2018",2348,1528,785,31,4,0,0,1519,1519,1513,820,9,0,6
+"bus","2022",3544,2318,1173,42,6,5,0,2295,2295,2149,1226,23,0,146
+"bus","2024",3309,2139,1116,43,1,10,0,2124,2124,2054,1170,15,0,70
+"labor","2018",2348,1488,785,70,5,0,0,1480,1480,1474,860,8,0,6
+"labor","2022",3544,2276,1173,84,4,7,0,2254,2254,2111,1268,22,0,143
+"labor","2024",3309,1060,2198,37,1,13,0,1055,1055,1023,2249,5,0,32

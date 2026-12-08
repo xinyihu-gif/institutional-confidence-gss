@@ -1,0 +1,5 @@
+Dataset: NORC General Social Survey 1972-2024 cumulative cross-sectional, Release 3a (July 2026)
+Source: https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip
+Data file: gss7224_r3a.dta
+Analysis date: 2026-12-06
+MD5: f3e13185ffc07bee1701c92ec1d06550

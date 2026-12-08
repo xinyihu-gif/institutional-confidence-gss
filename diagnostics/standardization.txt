@@ -1,0 +1,4 @@
+WTSSNRPS was normalized to equal total weight in each full wave before complete-case selection.
+Adjusted predictions use one fixed, common covariate distribution: core respondents in the three years with valid age, education, sex, and WRKSTAT.
+After excluding missing covariates, the target distribution's year shares need not be equal; see standardization_wave_shares.csv.
+Delta-method variance uses each model's full survey-design-adjusted coefficient covariance matrix and treats the target covariate distribution as fixed.

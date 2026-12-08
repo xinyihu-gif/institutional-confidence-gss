@@ -1,0 +1,4 @@
+The 12 low-confidence percentages match a direct recomputation from the raw Stata values and weights.
+Sample-audit counts reconcile at each exclusion step (outcome, class, covariates).
+The three weighted response categories sum to 100% in every group.
+All adjusted predicted probabilities lie between 0 and 1.

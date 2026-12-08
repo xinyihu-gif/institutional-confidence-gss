@@ -1,0 +1,13 @@
+# GSS microdata and respondent-level files (not redistributed)
+data/raw/*
+data/processed/*
+*.zip
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+.env.*
+.DS_Store
